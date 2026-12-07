@@ -1,1 +1,1 @@
-![alt text](<Business Innovation Blog Post-1.png>)
+![alt text](BusinessInnovation.png)
