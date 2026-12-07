@@ -5,22 +5,17 @@ copyright: Copyright &copy; 2024 Aishwarya Kaura
 repo_name: mdef-portfolio
 repo_url: https://github.com/aishwaryakaura/mdef-portfolio
 
-# Navigation
 nav:
   - Home: index.md
-  - About: 
-    - Me: about/me.md
+  - About: about/me.md
   - Projects: projects.md
   - Reflections: reflections.md
 
-# Important settings
 use_directory_urls: true
 
-# Theme configuration
 theme:
   name: material
-  
-  # Color palette
+
   palette:
     - scheme: default
       primary: green
@@ -34,13 +29,11 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-  
-  # Font settings
+
   font:
     text: Roboto
     code: Roboto Mono
-  
-  # Theme features
+
   features:
     - navigation.tabs
     - navigation.tabs.sticky
@@ -50,7 +43,6 @@ theme:
     - toc.integrate
     - navigation.indexes
 
-# Markdown extensions
 markdown_extensions:
   - attr_list
   - md_in_html
@@ -58,14 +50,11 @@ markdown_extensions:
   - codehilite
   - pymdownx.superfences
   - pymdownx.details
-  - meta
 
-# Plugins
 plugins:
   - search
   - git-revision-date-localized:
       enable_creation_date: true
 
-# Extra CSS
 extra_css:
   - stylesheets/extra.css
