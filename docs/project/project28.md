@@ -1,0 +1,1 @@
+![alt text](<Business Innovation Blog Post-1.png>)
