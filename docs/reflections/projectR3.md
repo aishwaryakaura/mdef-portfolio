@@ -1,7 +1,1 @@
----
-title: Reflection 3
----
-
-# Reflection 3
-
-Content coming soon...
+![alt text](<Business Innovation Blog Post-1.png>)
